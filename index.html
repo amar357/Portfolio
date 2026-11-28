@@ -1,1 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.2"> 
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+    <header>
+        <nav>
+            <h1 class="logo">MON PORTFOLIO</h1>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="accueil" class="accueil">
+
+        <h2 class="titre">
+           Bienvenue sur mon site 
+        </h2>
+
+    </section>
+
+    <section id="apropos">
+        <h2 class="titre">À propos de moi</h2>
+        <div class="apropos-container">
+            <div class="photo">
+                <img src="data:image/png;base64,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" alt="Ma photo">
+            </div>
+            <div class="description">
+                <p>
+                    Je suis étudiant en informatique.
+                    J'apprends actuellement HTML, CSS et JavaScript.
+                </p>
+                <p>
+                    Mon objectif est de développer mes compétences
+                    dans le développement web et la programmation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="competences">
+        <h2 class="titre">Mes compétences</h2>
+        <div class="competences-container">
+            <div class="competence">
+                <h3>HTML</h3>
+                <p>Structure des pages web.</p>
+            </div>
+            <div class="competence">
+                <h3>CSS</h3>
+                <p>Design, mise en page et animations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets">
+        <h2 class="titre">Mes projets</h2>
+
+        <div class="projets-container">
+            <div class="projet">
+                <h3>Site scolaire</h3>
+                <p>
+                    Un site web réalisé avec HTML et CSS<br>
+                    pour présenter un établissement scolaire.
+                </p>
+                <a href="#" class="btn">Voir le projet</a>
+            </div>
+
+            <div class="projet">
+                <h3>Formulaire d'inscription</h3>
+                <p>
+                    Un formulaire avec plusieurs champs<br>
+                    et une interface personnalisée.
+                </p>
+                <a href="#" class="btn">Voir le projet</a>
+            </div>
+
+            <div class="projet">
+                <h3> Web restaurant</h3>
+                <p>
+                    Un petit site web pour un restaurant,<br>
+                    en utilisant html et css.
+                </p>
+                <a href="amar357.github.io/restaurant" class="btn" target="_blank">Voir le projet</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="contact">
+        <h2 class="titre">Contact</h2>
+        <form>
+            <input type="text" placeholder="Votre nom">
+            <input type="email" placeholder="Votre email">
+            <textarea placeholder="Votre message..."></textarea>
+            <div class="buttons">
+                <button type="submit" class="e">Envoyer</button>
+                <button type="reset" class="s">Supprimer</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Mon Portfolio — Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
