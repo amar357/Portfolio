@@ -77,27 +77,6 @@ section {
     padding: 30px 3%;
     min-height: 400px;
 }  
-.marquee {
-    width: 100%;
-    overflow: hidden;
-    max-width: 100%;
-}
-
-.marquee-content {
-    display: flex;
-    flex-wrap: nowrap;
-    width: max-content;
-    gap: 60px;
-    animation: defilement 30s linear infinite;
-}
-
-.marquee-content span {
-    flex-shrink: 0;
-    white-space: nowrap;
-    font-size: 20px;
-    color: #22d3ee;
-    font-weight: bold;
-}
 mark{
     color:var(--fond);
     font-style: oblique;
